@@ -1,0 +1,20 @@
+name = "serverless-backend-demo"
+compatibility_date = "2024-04-05"
+main = "src/index.ts"
+
+# D1 Database Configuration
+[[d1_databases]]
+binding = "DB" # Available in your Worker on env.DB
+database_name = "my-d1-db"
+database_id = "YOUR_DATABASE_ID_HERE" # Replace with your D1 database ID
+
+# [vars]
+# MY_VARIABLE = "production_value"
+
+# [[kv_namespaces]]
+# binding = "MY_KV_NAMESPACE"
+# id = "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+
+# [[r2_buckets]]
+# binding = "MY_BUCKET"
+# bucket_name = "my-bucket"
